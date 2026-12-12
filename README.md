@@ -20,7 +20,7 @@ To evaluate
 - Total Sales and profit performance
 - Month-on-month (MoM) growth trend
 - Product wise profitability
-- Prepresentative wise profitability
+- Representative wise profitability
 - Shipment and box distribution patterns
 - Profit margin efficiency
 
