@@ -1,7 +1,11 @@
 # Chocolates-Sales and Profit Performance Dashboard
 
 
-![Dashboard preview](<img width="1297" height="867" alt="Sales and profit Perfrmance Dashboard" src="https://github.com/user-attachments/assets/a9d7f943-95bc-4a2a-9eb6-225ea7e54ecd" />)
+<img width="1297" height="867" alt="Sales and profit Perfrmance Dashboard" src="https://github.com/user-attachments/assets/579a68d3-b603-42e3-9742-8dd2d3f6d2b9" />
+
+<img width="1583" height="850" alt="Product Performance Dashboard" src="https://github.com/user-attachments/assets/518cc19c-0739-44d3-8363-9826a2ffa3a1" />
+
+
 
 
 
