@@ -1,4 +1,4 @@
-# Awesome Chocolates-Sales and Profit Performance Dashboard
+# Chocolates-Sales and Profit Performance Dashboard
 
 
 ![Dashboard preview](<img width="1297" height="867" alt="Sales and profit Perfrmance Dashboard" src="https://github.com/user-attachments/assets/a9d7f943-95bc-4a2a-9eb6-225ea7e54ecd" />)
